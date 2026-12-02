@@ -29,3 +29,6 @@ overrides:
   esbuild@>=0.27.3 <0.28.1: 0.28.2
   # serve pins a compression version affected by CVE-2026-87776.
   compression@<1.8.2: 1.8.2
+  # Use patched versions outside the ranges declared by these two packages.
+  '@mapbox/node-pre-gyp@2>tar': ^8.0.2
+  'readdir-glob@3>minimatch': ^11.0.8
